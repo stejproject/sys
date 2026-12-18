@@ -142,3 +142,4 @@ a.new{color:var(--red)}
 @media (prefers-reduced-motion:reduce){#page-body .accordion .acc-panel:not([hidden]){animation:none}}
 
 #google_translate_element{overflow:auto; height:30%;width:100%;}
+.quiz-opt, .quiz-progress{display:flex;gap:5px;}
