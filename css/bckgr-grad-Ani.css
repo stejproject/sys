@@ -77,15 +77,11 @@ body::-webkit-scrollbar-track {
   color: #fff;
 }
 
-.darkmode .motion-dot{
-  background-color: #fff !important;
-}
-
 .darkmode h5{
   background-color: #202020;
-     background-size: cover;
-     background-attachment: scroll;
-     background-repeat: repeat;
+  background-size: cover;
+  background-attachment: scroll;
+  background-repeat: repeat;
   color: #fff;
 }
 
