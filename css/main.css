@@ -86,22 +86,35 @@
 }
 
 #motionCuesLayer {
-    position: fixed;
-    inset: 0;
-    pointer-events: none; /* Agar tombol panah < dan > tetap bisa diklik */
-    z-index: 9999;
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9999;
 }
+
 .motion-dot {
-    position: absolute;
-    width: 10px;
-    height: 10px;
-    background-color: #5b18858c;
-    border-radius: 50%;
-    transition: transform 0.08s linear; /* Gerakan halus */
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background-color: rgba(91, 24, 133, 0.55);
+  border-radius: 50%;
+  transition: transform 0.08s linear;
 }
+html.darkmode .motion-dot {
+  background-color: rgba(255, 255, 255, 0.75);
+}
+
 /* #btnAntiMabuk.aktif {
-    background-color: #5b1885;
-    color: #fff;
+  background-color: #5b1885;
+  color: #fff;
+}
+html.darkmode #btnAntiMabuk {
+  border-color: #c4a1ff;
+  color: #c4a1ff;
+}
+html.darkmode #btnAntiMabuk.aktif {
+  background-color: #c4a1ff;
+  color: #1a1a1a;
 } */
 
 zero-md{
