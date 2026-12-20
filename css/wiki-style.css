@@ -143,3 +143,4 @@ a.new{color:var(--red)}
 
 #google_translate_element{overflow:auto; height:30%;width:100%;}
 .quiz-opt, .quiz-progress{display:flex;gap:5px;}
+select[name="topic"] {width: 45vw;}
