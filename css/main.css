@@ -95,7 +95,7 @@
     position: absolute;
     width: 10px;
     height: 10px;
-    background-color: rgba(91, 24, 133, 0.55); /* Warna ungu selaras tema */
+    background-color: #5b18858c;
     border-radius: 50%;
     transition: transform 0.08s linear; /* Gerakan halus */
 }
