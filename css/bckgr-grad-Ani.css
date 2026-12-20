@@ -78,7 +78,7 @@ body::-webkit-scrollbar-track {
 }
 
 .darkmode .motion-dot{
-  background-color: #fff;
+  background-color: #fff !important;
 }
 
 .darkmode h5{
